@@ -26,7 +26,8 @@ I personally recommend doing some research yourself before deciding on a distro 
 3. (sel4) Secure, microkernel OS.
 Once you have chosen the version you want and downloaded the ISO file go to the Virtual box home page and click the new icon. Here you will you choose the compute specifications of your virtual machine.
 ![VM Config page](images.jpeg)
-When choosing the specs for your VM keep in mind **WHAT** you plan to use it for. The bare minimum specs I recommend are 8 gigabytes of ram, and at least 25 gigabytes of storage. 
+
+When choosing the specs for your VM keep in mind **WHAT** you plan to use it for. The bare minimum specs I recommend are 8 gigabytes of ram, and at least 25 gigabytes of storage. You will also need to choose a Password for your new VM, keep this in physical writing, not on your home device. 
 
 
 ### What is OSINT
