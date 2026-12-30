@@ -49,6 +49,9 @@ Commands for Linux:
 11. `file` Downloadable with `sudo apt update && sudo apt install file` gives information on true file type.
 12. `sudo` Used with commands needing elevated permissions, needs root password.
 13. `apt install && apt install` Used to install or update packages.
+14. `cd` Change your current directory. `cd ..` goes back one directory, `cd /home/data/systems` would take you to a directory called systems.
+15. `cat` Used to grab and read a file. You need to be in the directory or include the directory path.
+16. `--help` Used to get more information on a certain commands.  
 
 
 This list is the absolute bare minimum to get you started with Linux, for other commands refer to the cheat sheets and repositories below. 
