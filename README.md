@@ -33,6 +33,27 @@ Once you have chosen the version you want and downloaded the ISO file go to the 
 
 When choosing the specs for your VM keep in mind **WHAT** you plan to use it for. The bare minimum specs I recommend are 8 gigabytes of ram, and at least 25 gigabytes of storage. You will also need to choose a Password for your new VM, keep this in physical writing, not on your home device. 
 
+Once you set up your VM, you can start messing around with your options, apps or configs. One thing I absolutely recommend is using the terminal and learning some commands for your dedicated OS. 
+
+Commands for Linux:
+1. 'mkdir' This command makes a directory.
+2. 'touch' This command makes a file. Example: 'touch file.txt'.
+3. 'rm' Removes a file.
+4. 'cp' Copies a file to another location or file.
+5. 'ls' Lists all files in your current directory location.
+6. 'ls -la' Lists all files and there features and information.
+7. 'chmod +x' Gives a file executable permissions.
+8. './file.py' Runs a file named file.py (can run any file with executable permissions, depending on file type).
+9. 'grep' Searches for a certain key word for phrase. Example: 'grep -rEw "flag|pass" data/loginfo'. I recommend doing more research into the grep commands list, as it will appear again in the Stego and Forensics sections.
+10. 'clear' Clears the terminal.
+11. 'file' Downloadable with 'sudo apt update && sudo apt install file' gives information on true file type.
+12. 'sudo' Used with commands needing elevated permissions, needs root password.
+13. 'apt install && apt install' Used to install or update packages.
+
+
+This list is the absolute bare minimum to get you started with Linux, for other commands refer to the cheat sheets and repositories below. 
+https://medium.com/@teerup.mirrey20/bash-scripting-cheatsheet-733fffc05fd9
+
 
 ### What is OSINT
 
